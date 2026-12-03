@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.venv/
+runtime/
+/Трафик-Windows-x64.zip

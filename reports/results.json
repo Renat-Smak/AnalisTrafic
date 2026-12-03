@@ -1,0 +1,228 @@
+{
+  "model_id": "knn",
+  "model_name": "Метод ближайших соседей",
+  "threshold": 0.646840846038671,
+  "baseline_name": "Максимальное отклонение одного признака",
+  "baseline_threshold": 2.6652750144844353,
+  "features": [
+    "Длительность потока, с",
+    "Число прямых пакетов",
+    "Число обратных пакетов",
+    "Полезная нагрузка прямых пакетов, байт",
+    "Полезная нагрузка обратных пакетов, байт",
+    "Средний интервал между пакетами, мкс"
+  ],
+  "k": 5,
+  "reference_size": 512,
+  "seed": 42,
+  "target_fpr": 0.05,
+  "calibration_normals": 949,
+  "counts": {
+    "train": 3127,
+    "validation": 1681,
+    "test": 1680
+  },
+  "sha256": {
+    "train": "447e6800bfcd7eb6842c8af3b6396d0bf21f7eec68d1e4388da603fd929ae13d",
+    "validation": "afd0f596fea5a834855586cc6a0b31b89874f1222e779e983db3c9c053e6af91",
+    "test": "84320b123b1d5d2ac1c579c08d08e8911442eb4bb26b661e3b19f20e71cf54f0"
+  },
+  "validation": {
+    "tp": 699,
+    "tn": 902,
+    "fp": 47,
+    "fn": 33,
+    "precision": 0.9369973190348525,
+    "recall": 0.9549180327868853,
+    "f1": 0.945872801082544,
+    "fpr": 0.04952581664910432,
+    "accuracy": 0.9524092801903629,
+    "classes": {
+      "normal": {
+        "precision": 0.9647058823529412,
+        "recall": 0.9504741833508957,
+        "f1": 0.9575371549893843,
+        "support": 949
+      },
+      "attack": {
+        "precision": 0.9369973190348525,
+        "recall": 0.9549180327868853,
+        "f1": 0.945872801082544,
+        "support": 732
+      }
+    }
+  },
+  "validation_baseline": {
+    "tp": 488,
+    "tn": 903,
+    "fp": 46,
+    "fn": 244,
+    "precision": 0.9138576779026217,
+    "recall": 0.6666666666666666,
+    "f1": 0.7709320695102686,
+    "fpr": 0.04847207586933614,
+    "accuracy": 0.8274836406900654,
+    "classes": {
+      "normal": {
+        "precision": 0.7872711421098518,
+        "recall": 0.9515279241306639,
+        "f1": 0.8616412213740458,
+        "support": 949
+      },
+      "attack": {
+        "precision": 0.9138576779026217,
+        "recall": 0.6666666666666666,
+        "f1": 0.7709320695102686,
+        "support": 732
+      }
+    }
+  },
+  "test": {
+    "tp": 663,
+    "tn": 904,
+    "fp": 43,
+    "fn": 70,
+    "precision": 0.9390934844192634,
+    "recall": 0.9045020463847203,
+    "f1": 0.9214732453092426,
+    "fpr": 0.0454065469904963,
+    "accuracy": 0.9327380952380953,
+    "classes": {
+      "normal": {
+        "precision": 0.9281314168377823,
+        "recall": 0.9545934530095037,
+        "f1": 0.9411764705882353,
+        "support": 947
+      },
+      "attack": {
+        "precision": 0.9390934844192634,
+        "recall": 0.9045020463847203,
+        "f1": 0.9214732453092426,
+        "support": 733
+      }
+    }
+  },
+  "baseline": {
+    "tp": 607,
+    "tn": 919,
+    "fp": 28,
+    "fn": 126,
+    "precision": 0.9559055118110236,
+    "recall": 0.8281036834924966,
+    "f1": 0.8874269005847953,
+    "fpr": 0.029567053854276663,
+    "accuracy": 0.9083333333333333,
+    "classes": {
+      "normal": {
+        "precision": 0.8794258373205741,
+        "recall": 0.9704329461457233,
+        "f1": 0.9226907630522089,
+        "support": 947
+      },
+      "attack": {
+        "precision": 0.9559055118110236,
+        "recall": 0.8281036834924966,
+        "f1": 0.8874269005847953,
+        "support": 733
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "name": "ARP_poisioning",
+      "label": 1,
+      "total": 255,
+      "flagged": 197,
+      "flagged_rate": 0.7725490196078432,
+      "recall": 0.7725490196078432
+    },
+    {
+      "name": "DDOS_Slowloris",
+      "label": 1,
+      "total": 253,
+      "flagged": 253,
+      "flagged_rate": 1.0,
+      "recall": 1.0
+    },
+    {
+      "name": "DOS_SYN_Hping",
+      "label": 1,
+      "total": 29,
+      "flagged": 29,
+      "flagged_rate": 1.0,
+      "recall": 1.0
+    },
+    {
+      "name": "MQTT_Publish",
+      "label": 0,
+      "total": 450,
+      "flagged": 3,
+      "flagged_rate": 0.006666666666666667,
+      "recall": null
+    },
+    {
+      "name": "Metasploit_Brute_Force_SSH",
+      "label": 1,
+      "total": 18,
+      "flagged": 18,
+      "flagged_rate": 1.0,
+      "recall": 1.0
+    },
+    {
+      "name": "NMAP_FIN_SCAN",
+      "label": 1,
+      "total": 2,
+      "flagged": 1,
+      "flagged_rate": 0.5,
+      "recall": 0.5
+    },
+    {
+      "name": "NMAP_OS_DETECTION",
+      "label": 1,
+      "total": 39,
+      "flagged": 39,
+      "flagged_rate": 1.0,
+      "recall": 1.0
+    },
+    {
+      "name": "NMAP_TCP_scan",
+      "label": 1,
+      "total": 22,
+      "flagged": 22,
+      "flagged_rate": 1.0,
+      "recall": 1.0
+    },
+    {
+      "name": "NMAP_UDP_SCAN",
+      "label": 1,
+      "total": 75,
+      "flagged": 64,
+      "flagged_rate": 0.8533333333333334,
+      "recall": 0.8533333333333334
+    },
+    {
+      "name": "NMAP_XMAS_TREE_SCAN",
+      "label": 1,
+      "total": 40,
+      "flagged": 40,
+      "flagged_rate": 1.0,
+      "recall": 1.0
+    },
+    {
+      "name": "Thing_Speak",
+      "label": 0,
+      "total": 454,
+      "flagged": 10,
+      "flagged_rate": 0.022026431718061675,
+      "recall": null
+    },
+    {
+      "name": "Wipro_bulb",
+      "label": 0,
+      "total": 43,
+      "flagged": 30,
+      "flagged_rate": 0.6976744186046512,
+      "recall": null
+    }
+  ]
+}

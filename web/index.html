@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сеть этого компьютера</title><link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head>
+<body>
+  <header><div class="wrap">Монитор сетевого трафика</div></header>
+  <main class="wrap">
+    <h1>Сеть этого компьютера</h1>
+    <p class="lead">Приём и передача данных через локальные сетевые адаптеры Windows.</p>
+    <p id="status" role="status">Подключение к счётчикам…</p>
+    <section class="assessment" aria-labelledby="assessment-title">
+      <h2 id="assessment-title">Что происходит сейчас</h2>
+      <strong id="verdict">Ожидание измерений</strong>
+      <p id="detail"></p>
+      <p class="note">Монитор видит объём передачи и частоту пакетов. Для вывода о кибератаке нужны дополнительные сведения: какое приложение использовало сеть, с кем оно соединялось и были ли в это время предупреждения защиты.</p>
+      <button id="save-report" type="button" disabled>Сохранить отчёт (.txt)</button>
+    </section>
+    <section>
+      <h2>Сетевые адаптеры</h2>
+      <div class="scroll"><table><thead><tr><th>Адаптер</th><th>Приём</th><th>Отправка</th><th>Пакеты/с ↓ / ↑</th><th>Состояние</th></tr></thead>
+      <tbody id="adapters"></tbody></table></div>
+      <p class="note">В первую минуту пользуйтесь сетью как обычно. По этим измерениям программа определит пороги отдельно для каждого адаптера.</p>
+    </section>
+    <section>
+      <h2>Журнал отклонений</h2>
+      <p id="empty">В журнале пока нет записей.</p>
+      <div class="scroll" id="journal" hidden><table><thead><tr><th>Дата и время</th><th>Адаптер</th><th>Показатель</th><th>Измерение</th><th>Порог</th><th>К порогу</th><th>Что проверить</th></tr></thead><tbody id="events"></tbody></table></div>
+      <p class="note">Показаны последние 100 записей. Длительная передача может дать несколько последовательных записей. Чтобы разобраться в текущем всплеске, нажмите Win+R, введите resmon и откройте вкладку «Сеть». Для прошлого события сопоставьте время с журналами приложений и антивируса.</p>
+    </section>
+  </main>
+</body></html>
