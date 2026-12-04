@@ -1,0 +1,62 @@
+{
+  "calibration_first": 773563664,
+  "calibration_count": 30,
+  "tn": 15002,
+  "fp": 0,
+  "fn": 3,
+  "tp": 4,
+  "recall": 0.5714285714285714,
+  "f1": 0.7272727272727273,
+  "episodes": 2,
+  "detected_episodes": 2,
+  "limits": [
+    32821.0,
+    32871.0,
+    60.5,
+    61.5
+  ],
+  "positive_windows": [
+    {
+      "window": 773563644,
+      "metric": "Исходящие пакеты",
+      "ratio": 0.14634146341463414,
+      "alarm": false
+    },
+    {
+      "window": 773563645,
+      "metric": "Приём данных",
+      "ratio": 1.5364857865391062,
+      "alarm": true
+    },
+    {
+      "window": 773563646,
+      "metric": "Приём данных",
+      "ratio": 0.6435818530818683,
+      "alarm": false
+    },
+    {
+      "window": 773563647,
+      "metric": "Исходящие пакеты",
+      "ratio": 0.0975609756097561,
+      "alarm": false
+    },
+    {
+      "window": 773563648,
+      "metric": "Приём данных",
+      "ratio": 1.0270710825386187,
+      "alarm": true
+    },
+    {
+      "window": 773563662,
+      "metric": "Приём данных",
+      "ratio": 1.2493373145242375,
+      "alarm": true
+    },
+    {
+      "window": 773563663,
+      "metric": "Приём данных",
+      "ratio": 2.1415404771335425,
+      "alarm": true
+    }
+  ]
+}
